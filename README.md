@@ -1,4 +1,4 @@
-# Eyes 👁️  
+# Eyes 👁️ 
 ### Real-Time Facial Stress & Agitation Analysis
 
 Eyes is a real-time computer vision system that analyzes facial landmarks to estimate stress and agitation levels from live webcam input. The project focuses on interpretable, landmark-based feature extraction rather than black-box emotion classifiers.
@@ -44,7 +44,7 @@ The system follows a modular pipeline:
 
 ---
 
-## Installation 📦
+## Installation 
 
 1. Clone the Repository:
     ```bash
@@ -71,16 +71,3 @@ The system follows a modular pipeline:
 4. Run the Main Script:
     ```bash
     python test_camera.py
-
-## Project Structure:
-core/
-|-- face_detection.py      # Face detection logic
-|-- landmarks.py           # Facial landmark extraction
-|-- feature_extraction.py  # Stress-related feature computation
-|-- tracking.py            # Multi-face centroid tracking
-
-
-
-
-
-
